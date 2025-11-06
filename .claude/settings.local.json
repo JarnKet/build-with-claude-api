@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install:*)",
+      "Bash(jupyter --version:*)",
+      "Bash(python -m jupyter:*)",
+      "Bash(Remove-Item -Recurse -Force .git)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
